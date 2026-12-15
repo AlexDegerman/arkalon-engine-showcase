@@ -7,7 +7,9 @@ This repository is the public showcase. The engine source is private; selected s
 **Play:** [engine.rpsleague.fi](https://engine.rpsleague.fi) (free, no ads, no account)
 
 <p align="center">
-  <img src="./assets/engine-showcase.gif" width="640" alt="Arkalon Engine demo: a swarm of enemies chasing the player across an isometric arena" />
+  <img src="./assets/engine-short.gif" width="640" alt="Arkalon Engine demo: a swarm of enemies chasing the player across an isometric arena" />
+  <br />
+  <a href="https://network.rpsleague.fi/engine-long.mp4">Watch the full demo walkthrough</a>
 </p>
 
 ## At a glance
